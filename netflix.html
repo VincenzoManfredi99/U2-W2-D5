@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
@@ -15,9 +16,9 @@
       crossorigin="anonymous"
     />
   </head>
-  <body>
-    <header style="background-color: rgb(23, 23, 23)">
-      <nav class="navbar navbar-expand-lg mx-4">
+  <body class="bg-netflix mx-2 mx-sm-4">
+    <header>
+      <nav class="navbar navbar-expand-lg">
         <div class="container-fluid p-0">
           <a class="navbar-brand" href="#">
             <img
@@ -27,7 +28,7 @@
             />
           </a>
           <button
-            class="navbar-toggler"
+            class="navbar-toggler text-light shadow-none p-0 fs-1"
             type="button"
             data-bs-toggle="collapse"
             data-bs-target="#navbarSupportedContent"
@@ -35,7 +36,7 @@
             aria-expanded="false"
             aria-label="Toggle navigation"
           >
-            <span class="navbar-toggler-icon"></span>
+            <i class="bi bi-list text-light"></i>
           </button>
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
@@ -56,17 +57,26 @@
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#"
+                <a
+                  class="nav-link active text-light"
+                  aria-current="page"
+                  href="#"
                   >Movies</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#"
+                <a
+                  class="nav-link active text-light"
+                  aria-current="page"
+                  href="#"
                   >Recently Added</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#"
+                <a
+                  class="nav-link active text-light"
+                  aria-current="page"
+                  href="#"
                   >My List</a
                 >
               </li>
@@ -75,41 +85,34 @@
               class="d-flex flex-column flex-lg-row align-items-start align-items-lg-center gap-3"
               role="search"
             >
-              <i class="bi bi-search"></i>
-              <h5 class="mb-lg-0">KIDS</h5>
-              <i class="bi bi-bell-fill"></i>
-              <a
-                class="nav-link dropdown-toggle"
-                href="#"
-                role="button"
-                data-bs-toggle="dropdown"
-                aria-expanded="false"
-              >
-                <img
-                  src="./Assets/avatar.png"
-                  alt="Profilo "
-                  style="width: 30px"
-                />
-              </a>
-              <ul class="dropdown-menu">
-                <li>
-                  <a class="dropdown-item" href="#">Action</a>
-                </li>
-                <li>
-                  <a class="dropdown-item" href="#">Another action</a>
-                </li>
-                <li><hr class="dropdown-divider" /></li>
-                <li>
-                  <a class="dropdown-item" href="#">Something else here</a>
-                </li>
-              </ul>
+              <i class="bi bi-search text-light"></i>
+              <h5 class="mb-lg-0 text-light">KIDS</h5>
+              <i class="bi bi-bell-fill text-light"></i>
+              <div class="dropdown">
+                <button
+                  class="btn text-light dropdown-toggle border-0 p-0"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                >
+                  <img src="./Assets/avatar.png" width="30px" alt="Profilo" />
+                </button>
+                <ul
+                  class="dropdown-menu dropdown-menu-start dropdown-menu-lg-end dropdown-menu-dark"
+                >
+                  <li><a class="dropdown-item" href="#">Azione</a></li>
+                  <li><a class="dropdown-item" href="#">Fantasy</a></li>
+                  <li><a class="dropdown-item" href="#">Animazione</a></li>
+                </ul>
+              </div>
             </form>
           </div>
         </div>
       </nav>
-      <div class="d-flex m-4 justify-content-between">
-        <div class="d-flex gap-5 align-items-center">
-          <h1>TV Shows</h1>
+      <div class="d-flex mt-4 justify-content-between">
+        <div
+          class="d-flex gap-5 align-items-center justify-content-between flex-grow-1 justify-content-sm-start"
+        >
+          <h1 class="text-light">TV Shows</h1>
           <div class="dropdown">
             <button
               class="btn bg-black text-light dropdown-toggle rounded-0 border-1 border-light"
@@ -119,23 +122,23 @@
             >
               <span class="me-4">Generi</span>
             </button>
-            <ul class="dropdown-menu">
+            <ul class="dropdown-menu dropdown-menu-dark">
               <li><a class="dropdown-item" href="#">Azione</a></li>
               <li><a class="dropdown-item" href="#">Fantasy</a></li>
               <li><a class="dropdown-item" href="#">Animazione</a></li>
             </ul>
           </div>
         </div>
-        <div class="d-flex align-items-center">
+        <div class="d-none d-sm-flex align-items-center">
           <button
-            class="btn bg-black text-light rounded-0 border-1 border-black mx-0"
+            class="btn text-light rounded-0 border-1 border-light mx-0"
             type="button"
             aria-expanded="false"
           >
             <i class="bi bi-list-nested"></i>
           </button>
           <button
-            class="btn bg-black text-light rounded-0 border-1 border-black mx-0"
+            class="btn text-light rounded-0 border-1 border-light mx-0"
             type="button"
             aria-expanded="false"
           >
@@ -144,6 +147,195 @@
         </div>
       </div>
     </header>
+
+    <!-- Primo carousel -->
+
+    <main>
+      <h3 class="text-light mt-4">Trending Now</h3>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img src="./Assets/media/media10.jpg" class="img-fluid" alt="Spy" />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media11.jpg"
+              class="img-fluid"
+              alt="The College"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media12.jpg"
+              class="img-fluid"
+              alt="Tribe"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media6.jpg"
+              class="img-fluid"
+              alt="The Social Dilemma"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media15.jpg"
+              class="img-fluid"
+              alt="Explained"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media14.webp"
+              class="img-fluid"
+              alt="BRBA"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondo carousel -->
+
+      <h3 class="text-light mt-4">Whatch it Again</h3>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media17.jpg"
+              class="img-fluid"
+              alt="The white helmet"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media18.jpg"
+              class="img-fluid"
+              alt="Spy Craft"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media19.webp"
+              class="img-fluid"
+              alt="Better Call Saul"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media20.jpg"
+              class="img-fluid"
+              alt="Inside Bill Brain"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media21.webp"
+              class="img-fluid"
+              alt="Vikings"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media22.webp"
+              class="img-fluid"
+              alt="HMYM"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Terzo Carousel -->
+
+      <h3 class="text-light mt-4">New Release</h3>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media23.webp"
+              class="img-fluid"
+              alt="Dream Big"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media24.jpg"
+              class="img-fluid"
+              alt="Our Planet"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media25.webp"
+              class="img-fluid"
+              alt="Madern Family"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media26.webp"
+              class="img-fluid"
+              alt="Leyla"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media27.jpg"
+              class="img-fluid"
+              alt="History 101"
+            />
+          </div>
+          <div class="col-6 col-sm-4 col-lg-2 p-0 copertina">
+            <img
+              src="./Assets/media/media28.jpg"
+              class="img-fluid"
+              alt="Peaky Blinders"
+            />
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="mt-5">
+      <div class="d-flex gap-5 mx-3 mb-2">
+        <i class="bi bi-facebook fs-4 text-secondary"></i>
+        <i class="bi bi-instagram fs-4 text-secondary"></i>
+        <i class="bi bi-twitter fs-4 text-secondary"></i>
+        <i class="bi bi-youtube fs-4 text-secondary"></i>
+      </div>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12 col-sm-6 col-md-3">
+            <p class="text-secondary">Audio and Subtitles</p>
+            <p class="text-secondary">Media Center</p>
+            <p class="text-secondary">Privacy</p>
+            <p class="text-secondary">Contact Us</p>
+            <button
+              class="btn text-secondary rounded-0 border-1 border-secondary mb-3"
+            >
+              Service Code
+            </button>
+            <p class="text-secondary text-nowrap">
+              Copyright: © 1997-2019 Netflix, Inc. {i-0d00fcda2fdf9c0de}
+            </p>
+          </div>
+          <div class="col-12 col-sm-6 col-md-3">
+            <p class="text-secondary">Audio Description</p>
+            <p class="text-secondary">Investor Relations</p>
+            <p class="text-secondary">Legal Notices</p>
+          </div>
+          <div class="col-12 col-sm-6 col-md-3">
+            <p class="text-secondary">Help Center</p>
+            <p class="text-secondary">Jobs</p>
+            <p class="text-secondary">Cookie Preferences</p>
+          </div>
+          <div class="col-12 col-sm-6 col-md-3">
+            <p class="text-secondary">Gift Cards</p>
+            <p class="text-secondary">Terms of Use</p>
+            <p class="text-secondary">Corporate Information</p>
+          </div>
+        </div>
+      </div>
+    </footer>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
